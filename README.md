@@ -817,7 +817,7 @@ mvn test
 
 ## License
 
-ecosystem.Ai 1.0 - See [https://ecosystem.Ai](https://ecosystem.Ai) for details
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
 
 ## Support
 
