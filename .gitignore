@@ -39,3 +39,8 @@ run.sh
 
 ### Other ###
 .DS_Store
+
+### build output and OS files (security review 2026-12-17) ###
+target/
+.DS_Store
+*.key
